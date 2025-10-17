@@ -3,8 +3,8 @@ import React, { useState } from 'react'
 import Table from './Table';
 
 export default function Tabs() {
-  let allitemtabss = ["دیفای", "حریم خصوصی", "متاورس", "قابل استخراج", "میم کوین", "استیبل کوین", "توکن", "iCO"]
-  let [activetab, setactivetab] = useState(0)
+  const allitemtabss = ["دیفای", "حریم خصوصی", "متاورس", "قابل استخراج", "میم کوین", "استیبل کوین", "توکن", "iCO"]
+  const [activetab, setactivetab] = useState(0)
   const [isOpen, setOpen] = useState(false)
 
   const toggleAccordion = () => {
